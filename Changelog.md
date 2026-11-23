@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.9.3](#093) | 2026-11-23 00:03 | [windows-e01fe56-brc34f096](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096) |
 | [0.9.2](#092) | 2026-11-22 23:26 | [windows-381ce16-brb856f47](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brb856f47) |
 | [0.9.1](#091) | 2026-11-22 23:12 | [windows-381ce16-br7508632](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-br7508632) |
 | [0.9](#09) | 2026-11-22 22:47 | [windows-381ce16-brf53ddb1](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brf53ddb1) |
@@ -20,6 +21,20 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.9.3
+
+2026-11-23 00:03 UTC · Keep the OSM credit whole beside the time slider and scale bar + Windows build: --onedir (fast exit and start, no temp… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096)
+
+#### Terrascope (core)
+
+- **Keep the OSM credit whole beside the time slider and scale bar** ([#27](https://github.com/fernandoaugusto21/Terrascope/pull/27))
+  Keep the "© OpenStreetMap contributors" credit whole when the time slider's label or the scale bar shares the map's footer row on a narrower map: the credit block moves up one row (its order kept) only when the footer row has no room for both.
+
+#### terrascope-br (plugin)
+
+- **Windows build: --onedir (fast exit and start, no temp extraction)** ([#31](https://github.com/fernandoaugusto21/terrascope-br/pull/31))
+  The Windows build is now a PyInstaller --onedir folder instead of a single --onefile exe, so terrascope.exe exits right after q and starts without unpacking its bundle into a temporary folder on every run. The zip holds the folder's contents (terrascope.exe and _internal/ at its root), so the Scoop manifest keeps bin "terrascope.exe" and needs no extract_dir; the zip name, release asset names and the latest/download manifest URL are unchanged.
 
 ## 0.9.2
 
@@ -43,121 +58,86 @@ Install the newest build with Scoop:
 
 2026-11-22 22:47 UTC · LayerRender.line_layers: braille lines in several colours in one layer's turn + Road network: the 39 municipalities of… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brf53ddb1)
 
-#### Terrascope (core)
-
-- **LayerRender.line_layers: braille lines in several colours in one layer's turn** ([#26](https://github.com/fernandoaugusto21/Terrascope/pull/26))
-  A layer's braille `lines` have one colour, and markers are drawn after every layer's lines. A layer that needs lines in several colours (a road network with one colour per class) had to use one marker per cell, which put it above every outline drawn by the layers listed after it.
-
-#### terrascope-br (plugin)
-
-- **Road network: the 39 municipalities of the RMSP, drawn under the IBGE outlines** ([#28](https://github.com/fernandoaugusto21/terrascope-br/pull/28))
-  **Area.** The generator keeps the roads with a node inside one of the 39 municipalities of the Região Metropolitana de São Paulo (`--area rmsp`, the default; `RMSP_CODES`, checked against the IBGE localities API), from the IBGE municipal mesh of SP (downloaded, or `--municipalities FILE`). The municipalities are rasterised on a 0.0005° grid (about 55 m) with the even-odd rule over every ring (neighbours' shared borders count twice, which keeps each inside); the extract is read in the box around them plus 0.01°, which also covers the south of the RMSP that the old box cut (-24.0643 against�
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### Terrascope (core)
+
+- **LayerRender.line_layers: braille lines in several colours in one layer's turn** ([#26](https://github.com/fernandoaugusto21/Terrascope/pull/26))
+  A layer's braille `lines` have one colour, and markers are drawn after every layer's lines. A layer that needs lines in several colours (a road network with one colour per class) had to use one marker per cell, which put it above every outline drawn by the layers listed after it.
+
+#### terrascope-br (plugin)
+
+- **Road network: the 39 municipalities of the RMSP, drawn under the IBGE outlines** ([#28](https://github.com/fernandoaugusto21/terrascope-br/pull/28))
+  **Area.** The generator keeps the roads with a node inside one of the 39 municipalities of the Região Metropolitana de São Paulo (`--area rmsp`, the default; `RMSP_CODES`, checked against the IBGE localities API), from the IBGE municipal mesh of SP (downloaded, or `--municipalities FILE`). The municipalities are rasterised on a 0.0005° grid (about 55 m) with the even-odd rule over every ring (neighbours' shared borders count twice, which keeps each inside); the extract is read in the box around them plus 0.01°, which also covers the south of the RMSP that the old box cut (-24.0643 against�
 
 ## 0.8
 
 2026-11-22 22:35 UTC · Basemap key: only what the tab draws + Slider play / pause button + Chuva Online radar: play / pause button · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-3c7fb1e-br9355164)
 
-#### Terrascope (core)
-
-- **Basemap key: only what the tab draws** ([#24](https://github.com/fernandoaugusto21/Terrascope/pull/24))
-  On a tab other than MAP, the basemap key showed the PROVINCES switch (province borders are only drawn on MAP, so it changed nothing) and, on a tab with `place_names: false`, the capital and city colours of names that are not drawn. On a plugin's BRASIL tab that was a seven-line block with nothing on the map to explain.
-- **Slider play / pause button** ([#25](https://github.com/fernandoaugusto21/Terrascope/pull/25))
-  A layer's time slider can have a play / pause button: a `SliderSpec` with `playing` set (False = paused, True = playing) gets ▶ (�� while playing) one cell after the caption field, before the scale bar's slot, so the label and the track do not move. The mouse on the button or the space key (`keys.slider_play`, listed by `--list-keys`) calls the new `Layer.toggle_slider_play()`; nothing happens for a slider without the button. Glyphs: `ui.slider_play` / `ui.slider_pause` (�� , not ‖: Cascadia Mono has no ‖).
-
-#### terrascope-br (plugin)
-
-- **Chuva Online radar: play / pause button** ([#27](https://github.com/fernandoaugusto21/terrascope-br/pull/27))
-  With the core's slider play button (fernandoaugusto21/Terrascope#25, SliderSpec.playing), the Chuva Online radar slider shows ▶ after its caption; the button or the space key plays the loop and �� pauses it.
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### Terrascope (core)
+
+- **Basemap key: only what the tab draws** ([#24](https://github.com/fernandoaugusto21/Terrascope/pull/24))
+  On a tab other than MAP, the basemap key showed the PROVINCES switch (province borders are only drawn on MAP, so it changed nothing) and, on a tab with `place_names: false`, the capital and city colours of names that are not drawn. On a plugin's BRASIL tab that was a seven-line block with nothing on the map to explain.
+- **Slider play / pause button** ([#25](https://github.com/fernandoaugusto21/Terrascope/pull/25))
+  A layer's time slider can have a play / pause button: a `SliderSpec` with `playing` set (False = paused, True = playing) gets ▶ (�� while playing) one cell after the caption field, before the scale bar's slot, so the label and the track do not move. The mouse on the button or the space key (`keys.slider_play`, listed by `--list-keys`) calls the new `Layer.toggle_slider_play()`; nothing happens for a slider without the button. Glyphs: `ui.slider_play` / `ui.slider_pause` (�� , not ‖: Cascadia Mono has no ‖).
+
+#### terrascope-br (plugin)
+
+- **Chuva Online radar: play / pause button** ([#27](https://github.com/fernandoaugusto21/terrascope-br/pull/27))
+  With the core's slider play button (fernandoaugusto21/Terrascope#25, SliderSpec.playing), the Chuva Online radar slider shows ▶ after its caption; the button or the space key plays the loop and �� pauses it.
 
 ## 0.7
 
 2026-11-22 22:21 UTC · Faster map frames: CGE/INMET area fill and road drawing vectorised · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-9cd0749-bre917726)
 
-#### terrascope-br (plugin)
-
-- **Faster map frames: CGE/INMET area fill and road drawing vectorised** ([#26](https://github.com/fernandoaugusto21/terrascope-br/pull/26))
-  Measured in the running application (BRASIL tab, 130x45, São Paulo, pans and zooms 64 to 729, live data), per pan or zoom step:
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### terrascope-br (plugin)
+
+- **Faster map frames: CGE/INMET area fill and road drawing vectorised** ([#26](https://github.com/fernandoaugusto21/terrascope-br/pull/26))
+  Measured in the running application (BRASIL tab, 130x45, São Paulo, pans and zooms 64 to 729, live data), per pan or zoom step:
 
 ## 0.6
 
 2026-11-22 21:48 UTC · br_viario: OpenStreetMap road network layer for the BRASIL tab · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-9cd0749-br25a773a)
 
-#### terrascope-br (plugin)
-
-- **br_viario: OpenStreetMap road network layer for the BRASIL tab** ([#25](https://github.com/fernandoaugusto21/terrascope-br/pull/25))
-  ## What
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### terrascope-br (plugin)
+
+- **br_viario: OpenStreetMap road network layer for the BRASIL tab** ([#25](https://github.com/fernandoaugusto21/terrascope-br/pull/25))
+  ## What
 
 ## 0.5
 
 2026-11-22 21:28 UTC · Add Brazilian Portuguese README · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-9cd0749-bref5c1cb)
 
-#### Terrascope (core)
-
-- **Add Brazilian Portuguese README** ([#23](https://github.com/fernandoaugusto21/Terrascope/pull/23))
-  Adds `README.pt-BR.md`, a Brazilian Portuguese translation of `README.md` (all sections), and a language switch line at the top of both files.
-
-#### terrascope-br (plugin)
-
-- **Add Brazilian Portuguese README** ([#24](https://github.com/fernandoaugusto21/terrascope-br/pull/24))
-  Adds `README.pt-BR.md`, a Brazilian Portuguese translation of `README.md` (all sections), and a language switch line at the top of both files.
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### Terrascope (core)
+
+- **Add Brazilian Portuguese README** ([#23](https://github.com/fernandoaugusto21/Terrascope/pull/23))
+  Adds `README.pt-BR.md`, a Brazilian Portuguese translation of `README.md` (all sections), and a language switch line at the top of both files.
+
+#### terrascope-br (plugin)
+
+- **Add Brazilian Portuguese README** ([#24](https://github.com/fernandoaugusto21/terrascope-br/pull/24))
+  Adds `README.pt-BR.md`, a Brazilian Portuguese translation of `README.md` (all sections), and a language switch line at the top of both files.
 
 ## 0.4
 
 2026-11-22 18:14 UTC · Release names: 0.N (merged pull requests) · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c)
 
-#### terrascope-br (plugin)
-
-- **Release names: 0.N (merged pull requests)** ([#23](https://github.com/fernandoaugusto21/terrascope-br/pull/23))
-  ## Change Windows build releases follow the name given by hand to the 0.2 release, \`0.2 (Windows Support + .br plugin)\`: - **number:** the highest \`0.<N>\` among the earlier releases, plus one (0.1 when there is none); - **summary:** the titles of the pull requests merged in the core and in this repository since the last release, joined with " + ", cut to 120 characters (\`rebuild\` when there are none).
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### terrascope-br (plugin)
+
+- **Release names: 0.N (merged pull requests)** ([#23](https://github.com/fernandoaugusto21/terrascope-br/pull/23))
+  ## Change Windows build releases follow the name given by hand to the 0.2 release, \`0.2 (Windows Support + .br plugin)\`: - **number:** the highest \`0.<N>\` among the earlier releases, plus one (0.1 when there is none); - **summary:** the titles of the pull requests merged in the core and in this repository since the last release, joined with " + ", cut to 120 characters (\`rebuild\` when there are none).
 
 ## 0.3
 
 2026-11-22 18:06 UTC · Side panel: size the info box for the selected layer + CGE regions: names, flood points, station and forecast · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f)
 
-#### Terrascope (core)
-
-- **Side panel: size the info box for the selected layer** ([#22](https://github.com/fernandoaugusto21/Terrascope/pull/22))
-  ## Problem With a vertical (side) panel, the weather layer sizes the info box from its own \`info_rows()\`. When the info box shows another layer's selection (an INMET warning, a plugin layer's region), the owner has nothing selected, so the box stayed three rows high (borders only) and the selection could not be read.
-
-#### terrascope-br (plugin)
-
-- **CGE regions: names, flood points, station and forecast** ([#22](https://github.com/fernandoaugusto21/terrascope-br/pull/22))
-  ## Change (layer \`br_inundation_cge\`) - **Names** of the 32 subprefeituras (the CGE's own spelling, GeoSampa's as fallback) from zoom 128, at a point inside each region, biggest first, none covering another. Clicking a name selects the region. - **Flood points of the day:** \`alagamentos.jsp\` is read with the states (every 5 min). The CGE lists points by region (zone, region, then each point: active or not, passable or not, time, street, direction, reference) and gives no position, so a region with active points gets \`≈<n>\` after its name (a mark alone below zoom 128): red when one is�
-
----
-
-terrascope.exe with this plugin; the tag names the core and plugin commits it was built from.
-Install the newest build: `scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json`
+#### Terrascope (core)
+
+- **Side panel: size the info box for the selected layer** ([#22](https://github.com/fernandoaugusto21/Terrascope/pull/22))
+  ## Problem With a vertical (side) panel, the weather layer sizes the info box from its own \`info_rows()\`. When the info box shows another layer's selection (an INMET warning, a plugin layer's region), the owner has nothing selected, so the box stayed three rows high (borders only) and the selection could not be read.
+
+#### terrascope-br (plugin)
+
+- **CGE regions: names, flood points, station and forecast** ([#22](https://github.com/fernandoaugusto21/terrascope-br/pull/22))
+  ## Change (layer \`br_inundation_cge\`) - **Names** of the 32 subprefeituras (the CGE's own spelling, GeoSampa's as fallback) from zoom 128, at a point inside each region, biggest first, none covering another. Clicking a name selects the region. - **Flood points of the day:** \`alagamentos.jsp\` is read with the states (every 5 min). The CGE lists points by region (zone, region, then each point: active or not, passable or not, time, street, direction, reference) and gives no position, so a region with active points gets \`≈<n>\` after its name (a mark alone below zoom 128): red when one is�
 
 ## 0.2
 
