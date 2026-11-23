@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0) |
 | [0.9.3](#093) | 2026-11-23 00:03 | [windows-e01fe56-brc34f096](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096) |
 | [0.9.2](#092) | 2026-11-22 23:26 | [windows-381ce16-brb856f47](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brb856f47) |
 | [0.9.1](#091) | 2026-11-22 23:12 | [windows-381ce16-br7508632](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-br7508632) |
@@ -21,6 +22,26 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.10
+
+2026-11-23 04:21 UTC · Allow a tab zoom_max up to 4096 + Align the forecast key's labels and wrap values at units + Wrap the map legend within… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0)
+
+#### Terrascope (core)
+
+- **Allow a tab zoom_max up to 4096** ([#28](https://github.com/fernandoaugusto21/Terrascope/pull/28))
+  Raises the highest `zoom_max` a tab may set from 1024 to 4096, so a tab (the BRASIL tab in terrascope-br, issue #33) can zoom far enough to read streets.
+- **Align the forecast key's labels and wrap values at units** ([#29](https://github.com/fernandoaugusto21/Terrascope/pull/29))
+  Core part of fernandoaugusto21/terrascope-br#34: the BRASIL info panel (30 columns) breaks values badly and the forecast key's labels run into their values.
+- **Wrap the map legend within a width limit and hide layers with nothing in view** ([#30](https://github.com/fernandoaugusto21/Terrascope/pull/30))
+  Core part of fernandoaugusto21/terrascope-br#35: the map legend on the BRASIL tab. With every layer on, one CGE row ran across most of the map, and the radar cells stayed under the legend.
+- **Widen the side panel on wide terminals and measure info labels** ([#31](https://github.com/fernandoaugusto21/Terrascope/pull/31))
+  Core part of the side-panel request from the terrascope-br work on fernandoaugusto21/terrascope-br#34. The BRASIL sidebar is about 15 columns of value text at 32 columns wide, so one CGE flood point ("17:37 R. Bresser · transitável") takes 2 to 4 lines.
+
+#### terrascope-br (plugin)
+
+- **Radar switch, CGE details, zoom 4096, legend visibility (#32–#35)** ([#36](https://github.com/fernandoaugusto21/terrascope-br/pull/36))
+  Radar switch, readable CGE details, zoom 4096 for the road network, and a legend that holds up with every BRASIL layer on. Needs the core at fernandoaugusto21/Terrascope#28–#31 (merged).
 
 ## 0.9.3
 
