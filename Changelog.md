@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b) |
 | [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0) |
 | [0.9.3](#093) | 2026-11-23 00:03 | [windows-e01fe56-brc34f096](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096) |
 | [0.9.2](#092) | 2026-11-22 23:26 | [windows-381ce16-brb856f47](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brb856f47) |
@@ -22,6 +23,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.10.1
+
+2026-11-23 04:45 UTC · Keep the switch of a BR layer in the legend while nothing of it is in view · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b)
+
+#### terrascope-br (plugin)
+
+- **Keep the switch of a BR layer in the legend while nothing of it is in view** ([#37](https://github.com/fernandoaugusto21/terrascope-br/pull/37))
+  Fixes the on/off switch of the radar, the CGE flooding and the roads disappearing from the legend in 0.10.
 
 ## 0.10
 
