@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b) |
 | [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b) |
 | [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0) |
 | [0.9.3](#093) | 2026-11-23 00:03 | [windows-e01fe56-brc34f096](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096) |
@@ -23,6 +24,17 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.11
+
+2026-12-01 19:27 UTC · Merge upstream main: Windows support (#26), place search (#18), Homebrew (#29) + Merge upstream main: translations (#27… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b)
+
+#### Terrascope (core)
+
+- **Merge upstream main: Windows support (#26), place search (#18), Homebrew (#29)** ([#32](https://github.com/fernandoaugusto21/Terrascope/pull/32))
+  Brings the fork's `main` up to date with `a-shygun/Terrascope` `main`, after the upstream merged the Windows port (a-shygun/Terrascope#26).
+- **Merge upstream main: translations (#27), layer and tab plugins (#28)** ([#33](https://github.com/fernandoaugusto21/Terrascope/pull/33))
+  Brings `main` level with `a-shygun/Terrascope` `main` again, after the upstream merged #27 (translations) and #28 (plugins) minutes after #32 here.
 
 ## 0.10.1
 
