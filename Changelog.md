@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b) |
 | [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b) |
 | [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b) |
 | [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0) |
@@ -24,6 +25,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.12
+
+2026-12-22 21:37 UTC · Draw plugin layers in entry point name order across packages · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b)
+
+#### Terrascope (core)
+
+- **Draw plugin layers in entry point name order across packages** ([#35](https://github.com/fernandoaugusto21/Terrascope/pull/35))
+  Plugin layers were added in `importlib.metadata` discovery order, which groups them by installed package in no promised order. With the Brazilian plugin split into TerrascopeBrCore, terrascope-br and TerrascopeRmsp (terrascope-br#41), the shared layers (IBGE outlines, global rain) and the regional ones (Chuva Online radar, CGE regions) come from different packages, and their draw order depended on which package Python listed first.
 
 ## 0.11
 
