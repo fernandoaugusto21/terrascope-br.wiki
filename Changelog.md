@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
 | [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b) |
 | [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b) |
 | [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b) |
@@ -25,6 +26,29 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.13
+
+2026-12-22 21:48 UTC · INMET warnings: own on/off switch in the legend + Name a warning over the whole view in the legend instead of filling i… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8)
+
+#### TerrascopeBrCore (shared layers)
+
+- **INMET warnings: own on/off switch in the legend** ([#1](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/1))
+  First half of fernandoaugusto21/terrascope-br#44 (the layer moved here with the split, #41).
+- **Name a warning over the whole view in the legend instead of filling it** ([#2](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/2))
+  Zoomed in far inside a wide INMET warning (for example a state-wide one over Greater São Paulo), the whole map turned one colour and hid everything under it.
+
+#### terrascope-br (plugin)
+
+- **Split: keep the BRASIL tab, fires and quakes on TerrascopeBrCore; bundle the three packages (Windows and Linux)** ([#42](https://github.com/fernandoaugusto21/terrascope-br/pull/42))
+  Part of #41: this repository keeps the national part, on TerrascopeBrCore, and the bundled build of the three packages.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Keep the CGE region fill over the whole view** ([#1](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/1))
+  TerrascopeBrCore is about to stop filling an INMET warning area that covers the whole view (it names it in the legend instead). A CGE region's colour is its state, so the CGE layer, a subclass of the INMET layer, opts out with `skip_covering_fill = False`. The attribute is harmless before TerrascopeBrCore has it, so this goes in first.
+- **Keep the city weather tests offline** ([#2](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/2))
+  Since the split, the `cache` fixture of `tests/test_cge_weather.py` wrote the fake IBGE outlines through this package's store (`<cache>/rmsp/ibge/`), while `municipality_at` reads TerrascopeBrCore's (`<cache>/br/ibge/`). Three tests therefore downloaded the real outlines, passed while IBGE answered, and failed on Ubuntu once IBGE refused the runner (`IBGE outlines: HTTP 403`).
 
 ## 0.12
 
