@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.17](#017) | 2026-12-23 16:52 | [windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359) |
 | [0.16](#016) | 2026-12-23 14:52 | [windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359) |
 | [0.15.1](#0151) | 2026-12-23 14:22 | [windows-1c97e58-br23d6bce-c37909a5-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3) |
 | [0.15](#015) | 2026-12-23 13:58 | [windows-40e1445-br23d6bce-c3af6171-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3) |
@@ -31,6 +32,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.17
+
+2026-12-23 16:52 UTC · Let a warning layer leave its edge cells tinted · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359)
+
+#### TerrascopeBrCore (shared layers)
+
+- **Let a warning layer leave its edge cells tinted** ([#8](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/8))
+  From TINT_ZOOM on, `warning_cells` gives an area's edge cells the full colour. A layer that draws its edges as braille lines (TerrascopeRmsp#5: the CGE regions, a few cells wide) needs those cells tinted like the inside.
 
 ## 0.16
 
