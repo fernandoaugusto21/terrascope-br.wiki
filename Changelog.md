@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.1](#0191) | 2026-12-23 18:03 | [windows-50b4bba-brdf18d20-c8b03afb-rf689602](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602) |
 | [0.19](#019) | 2026-12-23 17:41 | [windows-50b4bba-brdf18d20-c8b03afb-re3e6713](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713) |
 | [0.18](#018) | 2026-12-23 16:55 | [windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc) |
 | [0.17](#017) | 2026-12-23 16:52 | [windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359) |
@@ -34,6 +35,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.1
+
+2026-12-23 18:03 UTC · Keep GRANDE SP in the tab bar (INMET braille edges asked for from the CGE layer) · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602)
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Keep GRANDE SP in the tab bar (INMET braille edges asked for from the CGE layer)** ([#11](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/11))
+  Fixes #10.
 
 ## 0.19
 
