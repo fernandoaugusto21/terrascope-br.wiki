@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.15](#015) | 2026-12-23 13:58 | [windows-40e1445-br23d6bce-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3) |
 | [0.14](#014) | 2026-12-23 13:41 | [windows-40e1445-br3edd68e-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3) |
 | [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
 | [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
@@ -28,6 +29,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.15
+
+2026-12-23 13:58 UTC · Put the release number in the Scoop manifest version · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3)
+
+#### terrascope-br (plugin)
+
+- **Put the release number in the Scoop manifest version** ([#46](https://github.com/fernandoaugusto21/terrascope-br/pull/46))
+  `scoop update terrascope-br` now sees every new release: the Scoop manifest's version carries the release number after the core's version, as in `1.0.0.0.15-40e1445-br3edd68e-c3af6171-r28125d3`, instead of the build's commits alone.
 
 ## 0.14
 
