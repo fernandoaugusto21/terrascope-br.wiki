@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19](#019) | 2026-12-23 17:41 | [windows-50b4bba-brdf18d20-c8b03afb-re3e6713](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713) |
 | [0.18](#018) | 2026-12-23 16:55 | [windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc) |
 | [0.17](#017) | 2026-12-23 16:52 | [windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359) |
 | [0.16](#016) | 2026-12-23 14:52 | [windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359) |
@@ -33,6 +34,31 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19
+
+2026-12-23 17:41 UTC · Forecast periods: space after the icon + Layers are told the name of the active tab + Text labels of different layers n… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713)
+
+#### Terrascope (core)
+
+- **Forecast periods: space after the icon** ([#43](https://github.com/fernandoaugusto21/Terrascope/pull/43))
+  Closes #42. Each period of a day without hourly values is now drawn as icon, space, name; the name is cut one cell shorter, so the parts still fit their slots. Terminals draw the icons two cells wide, and the name lost its first letter under them. Tests: the existing period tests updated, plus one for the gap.
+- **Layers are told the name of the active tab** ([#44](https://github.com/fernandoaugusto21/Terrascope/pull/44))
+  WorldMap.render() already passes the active tab's flags to every layer (detailed, show_places, show_countries). It now passes the tab's name too, as `Layer.tab` ("" before the first tab is selected), so a layer shown on several tabs can draw differently on one of them.
+- **Text labels of different layers no longer run into each other** ([#45](https://github.com/fernandoaugusto21/Terrascope/pull/45))
+  Closes #41.
+
+#### TerrascopeBrCore (shared layers)
+
+- **INMET warnings: braille edges on the tabs that ask for them** ([#10](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/10))
+  Closes #9.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **GRANDE SP: INMET warnings with braille edges** ([#8](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/8))
+  Part of fernandoaugusto21/TerrascopeBrCore#9.
+- **CGE region names keep a blank cell between them** ([#9](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/9))
+  A region name (with its flood badge) that would touch another region's name, with no blank cell between, is left out like one that would cover it: "SapopembaSão Mateus" read as one name. The state markers' cells are still only kept uncovered (a name may start right after a marker).
 
 ## 0.18
 
