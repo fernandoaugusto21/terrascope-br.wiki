@@ -1,24 +1,25 @@
 # Changelog
 
-The Windows builds of terrascope-br (terrascope.exe with the plugin), newest first. Each version lists the pull
+The Windows builds of TerrascopeBr (terrascope.exe with the plugin), newest first. Each version lists the pull
 requests merged since the previous one, in the core (fernandoaugusto21/Terrascope) and in the plugin. A version
-`0.N.M` is a hotfix of `0.N`. The same notes are on each [release](https://github.com/fernandoaugusto21/terrascope-br/releases).
+`0.N.M` is a hotfix of `0.N`. The same notes are on each [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases).
 
 Install the newest build with Scoop:
 
-    scoop install https://github.com/fernandoaugusto21/terrascope-br/releases/latest/download/terrascope-br.json
+    scoop install https://github.com/fernandoaugusto21/TerrascopeBr/releases/latest/download/terrascope-br.json
 
 | Version | Date (UTC) | Release |
 |---|---|---|
-| [0.15.1](#0151) | 2026-12-23 14:22 | [windows-1c97e58-br23d6bce-c37909a5-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3) |
-| [0.15](#015) | 2026-12-23 13:58 | [windows-40e1445-br23d6bce-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3) |
-| [0.14](#014) | 2026-12-23 13:41 | [windows-40e1445-br3edd68e-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3) |
-| [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
-| [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
-| [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b) |
-| [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b) |
-| [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b) |
-| [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0) |
+| [0.16](#016) | 2026-12-23 14:52 | [windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359) |
+| [0.15.1](#0151) | 2026-12-23 14:22 | [windows-1c97e58-br23d6bce-c37909a5-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3) |
+| [0.15](#015) | 2026-12-23 13:58 | [windows-40e1445-br23d6bce-c3af6171-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3) |
+| [0.14](#014) | 2026-12-23 13:41 | [windows-40e1445-br3edd68e-c3af6171-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3) |
+| [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
+| [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
+| [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br3ffc91b) |
+| [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8553ad5-br3ffc91b) |
+| [0.10.1](#0101) | 2026-11-23 04:45 | [windows-d06f214-br3ffc91b](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-d06f214-br3ffc91b) |
+| [0.10](#010) | 2026-11-23 04:21 | [windows-d06f214-br1cec5a0](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-d06f214-br1cec5a0) |
 | [0.9.3](#093) | 2026-11-23 00:03 | [windows-e01fe56-brc34f096](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-e01fe56-brc34f096) |
 | [0.9.2](#092) | 2026-11-22 23:26 | [windows-381ce16-brb856f47](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-brb856f47) |
 | [0.9.1](#091) | 2026-11-22 23:12 | [windows-381ce16-br7508632](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-381ce16-br7508632) |
@@ -31,9 +32,33 @@ Install the newest build with Scoop:
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
 
+## 0.16
+
+2026-12-23 14:52 UTC · Point to TerrascopeBr, the new name of terrascope-br + Rename the repository to TerrascopeBr · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359)
+
+#### Terrascope (core)
+
+- **Point to TerrascopeBr, the new name of terrascope-br** ([#40](https://github.com/fernandoaugusto21/Terrascope/pull/40))
+  For fernandoaugusto21/TerrascopeBr#41: `terrascope-br` was renamed `TerrascopeBr`. The dispatch to the bundle now uses the new address (GitHub redirects the old one, so this is housekeeping); the comments and messages name it too.
+
+#### TerrascopeBrCore (shared layers)
+
+- **Point to TerrascopeBr, the new name of terrascope-br** ([#7](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/7))
+  For fernandoaugusto21/TerrascopeBr#41: `terrascope-br` was renamed `TerrascopeBr`.
+
+#### TerrascopeBr (plugin)
+
+- **Rename the repository to TerrascopeBr** ([#47](https://github.com/fernandoaugusto21/TerrascopeBr/pull/47))
+  Part of #41 (plan step 5): the repository is now `fernandoaugusto21/TerrascopeBr`.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Point to TerrascopeBr, the new name of terrascope-br** ([#6](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/6))
+  For fernandoaugusto21/TerrascopeBr#41: `terrascope-br` was renamed `TerrascopeBr`.
+
 ## 0.15.1
 
-2026-12-23 14:22 UTC · Keep the water or land colour behind text drawn over the map + INMET: only the warnings in force today, worst severity… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3)
+2026-12-23 14:22 UTC · Keep the water or land colour behind text drawn over the map + INMET: only the warnings in force today, worst severity… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3)
 
 #### Terrascope (core)
 
@@ -47,7 +72,7 @@ Install the newest build with Scoop:
 
 ## 0.15
 
-2026-12-23 13:58 UTC · Put the release number in the Scoop manifest version · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3)
+2026-12-23 13:58 UTC · Put the release number in the Scoop manifest version · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3)
 
 #### terrascope-br (plugin)
 
@@ -56,7 +81,7 @@ Install the newest build with Scoop:
 
 ## 0.14
 
-2026-12-23 13:41 UTC · Log the colour budget when TERRASCOPE_COLOR_DEBUG is set + Keep colour pairs back for the legend and the interface + Ke… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3)
+2026-12-23 13:41 UTC · Log the colour budget when TERRASCOPE_COLOR_DEBUG is set + Keep colour pairs back for the legend and the interface + Ke… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3)
 
 #### Terrascope (core)
 
@@ -72,7 +97,7 @@ Install the newest build with Scoop:
 
 ## 0.13.1
 
-2026-12-23 03:29 UTC · Name each kind of whole-view warning once in the legend + Release version by hand: a version input on the Windows build · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8)
+2026-12-23 03:29 UTC · Name each kind of whole-view warning once in the legend + Release version by hand: a version input on the Windows build · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8)
 
 #### TerrascopeBrCore (shared layers)
 
@@ -86,7 +111,7 @@ Install the newest build with Scoop:
 
 ## 0.13
 
-2026-12-22 21:48 UTC · INMET warnings: own on/off switch in the legend + Name a warning over the whole view in the legend instead of filling i… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8)
+2026-12-22 21:48 UTC · INMET warnings: own on/off switch in the legend + Name a warning over the whole view in the legend instead of filling i… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8)
 
 #### TerrascopeBrCore (shared layers)
 
@@ -109,7 +134,7 @@ Install the newest build with Scoop:
 
 ## 0.12
 
-2026-12-22 21:37 UTC · Draw plugin layers in entry point name order across packages · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b)
+2026-12-22 21:37 UTC · Draw plugin layers in entry point name order across packages · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-869e503-br3ffc91b)
 
 #### Terrascope (core)
 
@@ -118,7 +143,7 @@ Install the newest build with Scoop:
 
 ## 0.11
 
-2026-12-01 19:27 UTC · Merge upstream main: Windows support (#26), place search (#18), Homebrew (#29) + Merge upstream main: translations (#27… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b)
+2026-12-01 19:27 UTC · Merge upstream main: Windows support (#26), place search (#18), Homebrew (#29) + Merge upstream main: translations (#27… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8553ad5-br3ffc91b)
 
 #### Terrascope (core)
 
@@ -129,7 +154,7 @@ Install the newest build with Scoop:
 
 ## 0.10.1
 
-2026-11-23 04:45 UTC · Keep the switch of a BR layer in the legend while nothing of it is in view · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br3ffc91b)
+2026-11-23 04:45 UTC · Keep the switch of a BR layer in the legend while nothing of it is in view · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-d06f214-br3ffc91b)
 
 #### terrascope-br (plugin)
 
@@ -138,7 +163,7 @@ Install the newest build with Scoop:
 
 ## 0.10
 
-2026-11-23 04:21 UTC · Allow a tab zoom_max up to 4096 + Align the forecast key's labels and wrap values at units + Wrap the map legend within… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-d06f214-br1cec5a0)
+2026-11-23 04:21 UTC · Allow a tab zoom_max up to 4096 + Align the forecast key's labels and wrap values at units + Wrap the map legend within… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-d06f214-br1cec5a0)
 
 #### Terrascope (core)
 
