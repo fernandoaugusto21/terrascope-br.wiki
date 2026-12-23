@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.15.1](#0151) | 2026-12-23 14:22 | [windows-1c97e58-br23d6bce-c37909a5-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3) |
 | [0.15](#015) | 2026-12-23 13:58 | [windows-40e1445-br23d6bce-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br23d6bce-c3af6171-r28125d3) |
 | [0.14](#014) | 2026-12-23 13:41 | [windows-40e1445-br3edd68e-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3) |
 | [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
@@ -29,6 +30,20 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.15.1
+
+2026-12-23 14:22 UTC · Keep the water or land colour behind text drawn over the map + INMET: only the warnings in force today, worst severity… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3)
+
+#### Terrascope (core)
+
+- **Keep the water or land colour behind text drawn over the map** ([#39](https://github.com/fernandoaugusto21/Terrascope/pull/39))
+  Text drawn over the map (the legend, the scale bar, the time slider and the credits) keeps the water or land colour behind it, so it stays readable where a layer paints the cells under it, such as a yellow INMET warning area or heavy rain.
+
+#### TerrascopeBrCore (shared layers)
+
+- **INMET: only the warnings in force today, worst severity on top** ([#6](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/6))
+  Fixes #5
 
 ## 0.15
 
