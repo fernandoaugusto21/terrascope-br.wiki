@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.18](#018) | 2026-12-23 16:55 | [windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc) |
 | [0.17](#017) | 2026-12-23 16:52 | [windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r9bdc359) |
 | [0.16](#016) | 2026-12-23 14:52 | [windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-cfc102b0-r9bdc359) |
 | [0.15.1](#0151) | 2026-12-23 14:22 | [windows-1c97e58-br23d6bce-c37909a5-r28125d3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1c97e58-br23d6bce-c37909a5-r28125d3) |
@@ -32,6 +33,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.18
+
+2026-12-23 16:55 UTC · CGE regions in a state: a doubled braille edge in the state's colour · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc)
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **CGE regions in a state: a doubled braille edge in the state's colour** ([#7](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/7))
+  Closes #5. Needs fernandoaugusto21/TerrascopeBrCore#8 (`edge_cells`).
 
 ## 0.17
 
