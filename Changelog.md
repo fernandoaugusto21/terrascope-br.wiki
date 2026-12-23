@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.2](#0192) | 2026-12-23 18:59 | [windows-50b4bba-br8543b1c-c8b03afb-r19fb765](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765) |
 | [0.19.1](#0191) | 2026-12-23 18:03 | [windows-50b4bba-brdf18d20-c8b03afb-rf689602](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602) |
 | [0.19](#019) | 2026-12-23 17:41 | [windows-50b4bba-brdf18d20-c8b03afb-re3e6713](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713) |
 | [0.18](#018) | 2026-12-23 16:55 | [windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-0db8c8f-brdf18d20-c9cafe2b-r09548bc) |
@@ -35,6 +36,26 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.2
+
+2026-12-23 18:59 UTC · Expect the CGE layer under its new name br_pmsp_cge + Full-colour edge cells again for the CGE and INMET areas on GRAND… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765)
+
+#### TerrascopeBr (plugin)
+
+- **Expect the CGE layer under its new name br_pmsp_cge** ([#48](https://github.com/fernandoaugusto21/TerrascopeBr/pull/48))
+  TerrascopeRmsp#18 renamed the CGE layer `br_inundation_cge` to `br_pmsp_cge`. The bundle check (`packaging/windows/check_bundle.sh`), `tests/test_build_workflow.py`, `tests/test_entry_points.py` and `docs/RELEASING.md` still used the old name, so the 0.19.2 release build failed at *Check the executable* (run 51411106204).
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Full-colour edge cells again for the CGE and INMET areas on GRANDE SP** ([#17](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/17))
+  Closes #13.
+- **CGE layer renamed br_pmsp_cge: drawn over the IBGE city outlines** ([#18](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/18))
+  Closes #14.
+- **CGE: every subprefeitura filled with its state colour** ([#19](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/19))
+  Closes #15.
+- **Radar: drop the ground-clutter rings** ([#20](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/20))
+  Closes #12.
 
 ## 0.19.1
 
