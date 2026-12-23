@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.14](#014) | 2026-12-23 13:41 | [windows-40e1445-br3edd68e-c3af6171-r28125d3](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3) |
 | [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
 | [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
 | [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b) |
@@ -27,6 +28,22 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.14
+
+2026-12-23 13:41 UTC · Log the colour budget when TERRASCOPE_COLOR_DEBUG is set + Keep colour pairs back for the legend and the interface + Ke… · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-40e1445-br3edd68e-c3af6171-r28125d3)
+
+#### Terrascope (core)
+
+- **Log the colour budget when TERRASCOPE_COLOR_DEBUG is set** ([#37](https://github.com/fernandoaugusto21/Terrascope/pull/37))
+  Refs #36: step 1, measure before fixing.
+- **Keep colour pairs back for the legend and the interface** ([#38](https://github.com/fernandoaugusto21/Terrascope/pull/38))
+  Fixes #36: step 2, the fix (step 1, the measurement, was #37).
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Keep the newest road release: sort by publication date** ([#4](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/4))
+  Fixes #3.
 
 ## 0.13.1
 
