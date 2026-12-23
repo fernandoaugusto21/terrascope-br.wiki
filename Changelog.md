@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.13.1](#0131) | 2026-12-23 03:29 | [windows-869e503-br3edd68e-c3af6171-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8) |
 | [0.13](#013) | 2026-12-22 21:48 | [windows-869e503-br5dccfd4-c1759ca9-ra7697a8](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br5dccfd4-c1759ca9-ra7697a8) |
 | [0.12](#012) | 2026-12-22 21:37 | [windows-869e503-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3ffc91b) |
 | [0.11](#011) | 2026-12-01 19:27 | [windows-8553ad5-br3ffc91b](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-8553ad5-br3ffc91b) |
@@ -26,6 +27,20 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.13.1
+
+2026-12-23 03:29 UTC · Name each kind of whole-view warning once in the legend + Release version by hand: a version input on the Windows build · [release](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-869e503-br3edd68e-c3af6171-ra7697a8)
+
+#### TerrascopeBrCore (shared layers)
+
+- **Name each kind of whole-view warning once in the legend** ([#4](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/4))
+  Fixes #3.
+
+#### terrascope-br (plugin)
+
+- **Release version by hand: a version input on the Windows build** ([#45](https://github.com/fernandoaugusto21/terrascope-br/pull/45))
+  A run started by hand can now name the release with a chosen version, for example a patch made of feature branches: `gh workflow run build-windows.yml -f version=0.13.1`. The version must be higher than the latest release's, or the run fails.
 
 ## 0.13
 
