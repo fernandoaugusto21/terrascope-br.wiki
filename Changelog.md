@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.4](#0194) | 2026-12-24 18:23 | [windows-33ca089-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-33ca089-brb901136-c8b03afb-r34f91bf) |
 | [0.19.3](#0193) | 2026-12-24 17:31 | [windows-68db0bf-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-68db0bf-br8543b1c-c8b03afb-r34f91bf) |
 | [0.19.2](#0192) | 2026-12-23 18:59 | [windows-50b4bba-br8543b1c-c8b03afb-r19fb765](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765) |
 | [0.19.1](#0191) | 2026-12-23 18:03 | [windows-50b4bba-brdf18d20-c8b03afb-rf689602](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602) |
@@ -37,6 +38,24 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.4
+
+2026-12-24 18:23 UTC · Accept a hyphen for an underscore in --tab names + Start the map status lines below the open place search box + Earthqu… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-33ca089-brb901136-c8b03afb-r34f91bf)
+
+#### Terrascope (core)
+
+- **Accept a hyphen for an underscore in --tab names** ([#51](https://github.com/fernandoaugusto21/Terrascope/pull/51))
+  Closes #49.
+- **Start the map status lines below the open place search box** ([#52](https://github.com/fernandoaugusto21/Terrascope/pull/52))
+  Closes #50.
+
+#### TerrascopeBr (plugin)
+
+- **Earthquakes: wait for the next cycle after an IAG-USP failure** ([#51](https://github.com/fernandoaugusto21/TerrascopeBr/pull/51))
+  Closes #49.
+- **Credit the IAG-USP Seismology Center and record the data-use replies** ([#52](https://github.com/fernandoaugusto21/TerrascopeBr/pull/52))
+  Closes #50.
 
 ## 0.19.3
 
