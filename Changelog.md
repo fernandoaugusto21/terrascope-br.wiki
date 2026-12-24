@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.3](#0193) | 2026-12-24 14:33 | [windows-8f46326-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8f46326-br8543b1c-c8b03afb-r34f91bf) |
 | [0.19.2](#0192) | 2026-12-23 18:59 | [windows-50b4bba-br8543b1c-c8b03afb-r19fb765](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765) |
 | [0.19.1](#0191) | 2026-12-23 18:03 | [windows-50b4bba-brdf18d20-c8b03afb-rf689602](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602) |
 | [0.19](#019) | 2026-12-23 17:41 | [windows-50b4bba-brdf18d20-c8b03afb-re3e6713](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713) |
@@ -36,6 +37,22 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.3
+
+2026-12-24 14:33 UTC · Build the tab list after the plugin tabs load (#46) + CGE: regions in watch are not filled + Radar: frames known by the… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8f46326-br8543b1c-c8b03afb-r34f91bf)
+
+#### Terrascope (core)
+
+- **Build the tab list after the plugin tabs load (#46)** ([#47](https://github.com/fernandoaugusto21/Terrascope/pull/47))
+  Fixes #46.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **CGE: regions in watch are not filled** ([#22](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/22))
+  Fixes #21.
+- **Radar: frames known by their content and ordered by their file** ([#23](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/23))
+  Fixes #16.
 
 ## 0.19.2
 
