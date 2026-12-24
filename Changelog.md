@@ -10,7 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
-| [0.19.3](#0193) | 2026-12-24 14:33 | [windows-8f46326-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8f46326-br8543b1c-c8b03afb-r34f91bf) |
+| [0.19.3](#0193) | 2026-12-24 17:31 | [windows-68db0bf-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-68db0bf-br8543b1c-c8b03afb-r34f91bf) |
 | [0.19.2](#0192) | 2026-12-23 18:59 | [windows-50b4bba-br8543b1c-c8b03afb-r19fb765](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765) |
 | [0.19.1](#0191) | 2026-12-23 18:03 | [windows-50b4bba-brdf18d20-c8b03afb-rf689602](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-rf689602) |
 | [0.19](#019) | 2026-12-23 17:41 | [windows-50b4bba-brdf18d20-c8b03afb-re3e6713](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-brdf18d20-c8b03afb-re3e6713) |
@@ -40,12 +40,14 @@ Install the newest build with Scoop:
 
 ## 0.19.3
 
-2026-12-24 14:33 UTC · Build the tab list after the plugin tabs load (#46) + CGE: regions in watch are not filled + Radar: frames known by the… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-8f46326-br8543b1c-c8b03afb-r34f91bf)
+2026-12-24 17:31 UTC · Build the tab list after the plugin tabs load (#46) + Place search: the country in the interface's language (#34) + CGE… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-68db0bf-br8543b1c-c8b03afb-r34f91bf)
 
 #### Terrascope (core)
 
 - **Build the tab list after the plugin tabs load (#46)** ([#47](https://github.com/fernandoaugusto21/Terrascope/pull/47))
   Fixes #46.
+- **Place search: the country in the interface's language (#34)** ([#48](https://github.com/fernandoaugusto21/Terrascope/pull/48))
+  Fixes #34.
 
 #### TerrascopeRmsp (Greater São Paulo)
 
