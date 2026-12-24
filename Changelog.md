@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.5](#0195) | 2026-12-24 19:26 | [windows-1983e8d-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1983e8d-brb901136-c8b03afb-r34f91bf) |
 | [0.19.4](#0194) | 2026-12-24 18:23 | [windows-33ca089-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-33ca089-brb901136-c8b03afb-r34f91bf) |
 | [0.19.3](#0193) | 2026-12-24 17:31 | [windows-68db0bf-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-68db0bf-br8543b1c-c8b03afb-r34f91bf) |
 | [0.19.2](#0192) | 2026-12-23 18:59 | [windows-50b4bba-br8543b1c-c8b03afb-r19fb765](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-50b4bba-br8543b1c-c8b03afb-r19fb765) |
@@ -38,6 +39,15 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.5
+
+2026-12-24 19:26 UTC · CI: run macOS on main, nightly and on demand, not on pull requests · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1983e8d-brb901136-c8b03afb-r34f91bf)
+
+#### Terrascope (core)
+
+- **CI: run macOS on main, nightly and on demand, not on pull requests** ([#58](https://github.com/fernandoaugusto21/Terrascope/pull/58))
+  Hosted macOS arm64 runners are often short on capacity. Since 22 December, 41 of 54 macOS jobs in `Package checks` were never picked up by a runner and were cancelled after about 15 minutes, with no step run:
 
 ## 0.19.4
 
