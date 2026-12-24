@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.6](#0196) | 2026-12-24 20:10 | [windows-465ee43-brb901136-c8bf318b-ra02f3f3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-brb901136-c8bf318b-ra02f3f3) |
 | [0.19.5](#0195) | 2026-12-24 19:26 | [windows-1983e8d-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1983e8d-brb901136-c8b03afb-r34f91bf) |
 | [0.19.4](#0194) | 2026-12-24 18:23 | [windows-33ca089-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-33ca089-brb901136-c8b03afb-r34f91bf) |
 | [0.19.3](#0193) | 2026-12-24 17:31 | [windows-68db0bf-br8543b1c-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-68db0bf-br8543b1c-c8b03afb-r34f91bf) |
@@ -39,6 +40,29 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.6
+
+2026-12-24 20:10 UTC · Keep a tab credit list that names OpenStreetMap (#53) + Legend: opaque box with a ; switch, capital headings, thin row… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-brb901136-c8bf318b-ra02f3f3)
+
+#### Terrascope (core)
+
+- **Keep a tab credit list that names OpenStreetMap (#53)** ([#59](https://github.com/fernandoaugusto21/Terrascope/pull/59))
+  Fixes #53. `attribution_lines()` dropped every credit part containing "OpenStreetMap", so a plugin tab whose list ends with OpenStreetMap lost the whole list (BRASIL showed no data credits; GRANDE SP only GeoSampa). Now only the OpenStreetMap item of a comma-separated list is left out, and a part goes only when nothing else is left. New `tests/test_attribution_lines.py` (2 of its 3 tests fail on the old code). 576 passed locally.
+- **Legend: opaque box with a ; switch, capital headings, thin row between entries (#54, #55, #56)** ([#60](https://github.com/fernandoaugusto21/Terrascope/pull/60))
+  Fixes #54, #55, #56.
+
+#### TerrascopeBrCore (shared layers)
+
+- **Legend: leave out the IBGE outline layers unless a fetch fails (#11)** ([#12](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/12))
+  Fixes #11. New `SourceLayer.legend_hidden` (default False): such a layer returns no legend lines while its data is fine, old or not fetched yet, and its title with the reason when a fetch or a read fails, so a failure still reaches the user. Set on `StateOutlinesLayer` and `MunicipalityOutlinesLayer`; they keep their toggle keys and stay in `--list-layers`. Tests: the outline layers leave the legend in the three data states; the problem test still shows title + reason; the missing-file test checks the state instead of the legend line. READMEs (en, pt-BR) note it. 183 passed locally.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Legend: Monitoramento CGE-PMSP, ChuvaOnline IAG-USP (36km), CGE key in two lines (#27, #28, #29)** ([#31](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/31))
+  Fixes #27, #28, #29.
+- **Radar: one colour per 5 dBZ step, so the colour pairs do not run out (#30)** ([#32](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/32))
+  Fixes #30.
 
 ## 0.19.5
 
