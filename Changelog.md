@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.20.1](#0201) | 2026-12-26 19:18 | [windows-ae25ca1-brdaf08cd-cf94c0a8-r5ca7964](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-ae25ca1-brdaf08cd-cf94c0a8-r5ca7964) |
 | [0.20](#020) | 2026-12-26 18:17 | [windows-945b545-brdaf08cd-cf94c0a8-ra685e4f](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-945b545-brdaf08cd-cf94c0a8-ra685e4f) |
 | [0.19.7](#0197) | 2026-12-26 14:07 | [windows-465ee43-br3214a7a-cff04aa9-rde9d5a6](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-br3214a7a-cff04aa9-rde9d5a6) |
 | [0.19.6](#0196) | 2026-12-24 20:10 | [windows-465ee43-brb901136-c8bf318b-ra02f3f3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-brb901136-c8bf318b-ra02f3f3) |
@@ -42,6 +43,26 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.20.1
+
+2026-12-26 19:18 UTC · Legend: a frame with the title at the right, and the switched-off layers below a line (#61) + Colour debug names the te… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-ae25ca1-brdaf08cd-cf94c0a8-r5ca7964)
+
+#### Terrascope (core)
+
+- **Legend: a frame with the title at the right, and the switched-off layers below a line (#61)** ([#74](https://github.com/fernandoaugusto21/Terrascope/pull/74))
+  Closes #61.
+- **Colour debug names the terminal; swatch and map cells share a slot (TerrascopeRmsp#26)** ([#75](https://github.com/fernandoaugusto21/Terrascope/pull/75))
+  For fernandoaugusto21/TerrascopeRmsp#26 (legend swatches in colours the layers do not define; the red → green case from 0.11).
+- **Release 0.20.1: legend frame and colour debug** ([#76](https://github.com/fernandoaugusto21/Terrascope/pull/76))
+  Release 0.20.1 of the suite (one release, with TerrascopeRmsp's `fb-release-0201`).
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Sabesp pressure reduction sectors on GRANDE SP** ([#40](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/40))
+  Closes #25 once it reaches `main` (release 0.20.1).
+- **Release 0.20.1: Sabesp pressure reduction sectors** ([#41](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/41))
+  Release 0.20.1 of the suite (one release, with Terrascope #76).
 
 ## 0.20
 
