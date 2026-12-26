@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.20](#020) | 2026-12-26 18:17 | [windows-945b545-brdaf08cd-cf94c0a8-ra685e4f](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-945b545-brdaf08cd-cf94c0a8-ra685e4f) |
 | [0.19.7](#0197) | 2026-12-26 14:07 | [windows-465ee43-br3214a7a-cff04aa9-rde9d5a6](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-br3214a7a-cff04aa9-rde9d5a6) |
 | [0.19.6](#0196) | 2026-12-24 20:10 | [windows-465ee43-brb901136-c8bf318b-ra02f3f3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-brb901136-c8bf318b-ra02f3f3) |
 | [0.19.5](#0195) | 2026-12-24 19:26 | [windows-1983e8d-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1983e8d-brb901136-c8b03afb-r34f91bf) |
@@ -41,6 +42,68 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.20
+
+2026-12-26 18:17 UTC · Tests: pin the coast fade cells, the slider track and the border buttons + Plugin API (terrascope.api 1.0) and plugin t… · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-945b545-brdaf08cd-cf94c0a8-ra685e4f)
+
+#### Terrascope (core)
+
+- **Tests: pin the coast fade cells, the slider track and the border buttons** ([#63](https://github.com/fernandoaugusto21/Terrascope/pull/63))
+  Tests only: no change to `src/`.
+- **Plugin API (terrascope.api 1.0) and plugin test kit; 1.1.0** ([#64](https://github.com/fernandoaugusto21/Terrascope/pull/64))
+  First part of the 0.20 plugin contract, into the integration branch `fb-plugin-contract-020`.
+- **Layer.draw_after: declared draw order for plugin layers** ([#65](https://github.com/fernandoaugusto21/Terrascope/pull/65))
+  Second part of the 0.20 plugin contract, into `fb-plugin-contract-020`.
+- **Layer state in the core: enabled, shown (own switch), drawn; is_on()** ([#66](https://github.com/fernandoaugusto21/Terrascope/pull/66))
+  Third part of the 0.20 plugin contract, into `fb-plugin-contract-020`.
+- **Derive a tab's credit line from its layers' credit** ([#67](https://github.com/fernandoaugusto21/Terrascope/pull/67))
+  Fourth part of the 0.20 plugin contract, into `fb-plugin-contract-020`.
+- **Keep the asked background when a closest colour pair is picked (#62)** ([#68](https://github.com/fernandoaugusto21/Terrascope/pull/68))
+  Part of #62, into `fb-plugin-contract-020`.
+- **api: add config_dir()** ([#69](https://github.com/fernandoaugusto21/Terrascope/pull/69))
+  Into `fb-plugin-contract-020`. TerrascopeBrCore reads the INMET station key from `<config folder>/br/inmet_token.txt` (`config.USER_CONFIG_DIR`), which `terrascope.api` did not publish. API 1.0 is not released yet, so the name joins it without a minor bump. `test_core_settings_change_the_settings_inside_the_with_only` covers it together with `testing.core_settings(config_dir=)`. Core: 627 passed, 1 skipped.
+- **testing: patch_core(monkeypatch, ...)** ([#70](https://github.com/fernandoaugusto21/Terrascope/pull/70))
+  Into `fb-plugin-contract-020`. The plugins' tests change the core's settings in the middle of a test or in a fixture (`monkeypatch.setattr(config, "CACHE_DIR", ...)`, 18 places; `FETCH_NEW_DATA_FROM_API`, 13), which a `with core_settings(...)` block would make them re-indent. `patch_core` takes the same arguments and goes through pytest's `monkeypatch`, so the plugins' tests stop importing `terrascope.core.config`. New test: `test_patch_core_changes_the_settings_until_the_test_ends`. Core: 628 passed, 1 skipped.
+- **api: add format_number()** ([#71](https://github.com/fernandoaugusto21/Terrascope/pull/71))
+  Into `fb-plugin-contract-020`. TerrascopeRmsp shows CGE station readings in the regional number format through `terrascope.core.i18n.format_number`, with an `ImportError` fallback for an older core. API 1.0 is not released, so the name joins it. Covered in `test_in_language_switches_and_comes_back_to_english` (`12,5` in pt_BR, `12.5` in English).
+- **Join four overlap tests into their parametrized neighbours** ([#72](https://github.com/fernandoaugusto21/Terrascope/pull/72))
+  Four tests of `tests/test_map_overlap.py` become cases of their neighbours (43 lines less): the credit beside a slider (kept or lifted), the city label meeting a status line from the left, the label beside the OSM credit with and without a slider, and the status lines above a lifted credit. Every assertion is kept.
+- **Plugin API 1.0 and test kit (Terrascope 1.1)** ([#73](https://github.com/fernandoaugusto21/Terrascope/pull/73))
+  Integration branch of the plugin contract, merged once into main:
+
+#### TerrascopeBrCore (shared layers)
+
+- **Test the gaps mutation testing found in the INMET, IBGE and weather-provider sources** ([#13](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/13))
+  Tests only: no change to the code.
+- **Test the even-odd rule of both point-in-polygon tests and the lookup of nearby outlines** ([#15](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/15))
+  Tests only: no change to the code.
+- **Use terrascope.api and terrascope.testing; terrascope>=1.1** ([#16](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/16))
+  Into `fb-plugin-contract-020` (0.20 plugin contract). Needs the core's `fb-plugin-contract-020` (Terrascope 1.1: `terrascope.api`, `terrascope.testing`, `Layer.shown`/`drawn`/`switch_action`).
+- **Use the plugin API of Terrascope 1.1** ([#17](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/17))
+  Integration branch of the plugin contract, merged once into main: #16 moves the package to `terrascope.api` and the test kit `terrascope.testing` (requires terrascope>=1.1), plus the test-only PRs held for 0.20 (#13, #15). Tested against the core's integration branch; the core's main now has it (Terrascope#73).
+
+#### TerrascopeBr (plugin)
+
+- **Use the plugin API of Terrascope 1.1** ([#54](https://github.com/fernandoaugusto21/TerrascopeBr/pull/54))
+  Moves the package to the plugin contract of Terrascope 1.1: `terrascope.api` in the code, the test kit `terrascope.testing` in the tests.
+- **Plugin API of Terrascope 1.1 (0.20)** ([#55](https://github.com/fernandoaugusto21/TerrascopeBr/pull/55))
+  Integration branch of the plugin contract, merged once into main: #54 moves the package to `terrascope.api` and the test kit (requires terrascope>=1.1). The BRASIL tab's credit line is now derived by the core from each layer's `credit`; the quakes layer credits IAG-USP and USGS. The CI and the build install the other packages from the branch named like the base when it exists. The core, TerrascopeBrCore and TerrascopeRmsp main branches now carry the API (Terrascope#73, TerrascopeBrCore#17, TerrascopeRmsp#39).
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Tests: pin the thresholds of the CGE colour reading** ([#33](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/33))
+  Tests only: no change to `src/`.
+- **Test the gaps mutation testing found in the Chuva Online source** ([#34](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/34))
+  Tests only: no change to the code.
+- **Test that the first and last pixel columns of the frame are read** ([#36](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/36))
+  Tests only: no change to the code. **Stacked on #34**: opened against its branch, so the diff is this commit only; merge #34 first.
+- **Use the plugin API of Terrascope 1.1** ([#37](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/37))
+  Moves the package to the plugin contract of Terrascope 1.1: `terrascope.api` in the code, the test kit `terrascope.testing` in the tests, and no fallbacks for older cores.
+- **Join the CGE edge test into the fill test; drop the few-pixels test** ([#38](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/38))
+  The edge colours and the fill of two regions in different states become one exact check of the cell colours; the few-coloured-pixels test is dropped, its threshold being pinned by the synthetic colour-reading tests (15 lines less).
+- **Use the plugin API of Terrascope 1.1** ([#39](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/39))
+  Integration branch of the plugin contract, merged once into main: #37 moves the package to `terrascope.api` and the test kit (requires terrascope>=1.1), #38 joins two CGE tests (mutation run: no kill lost), and the test-only PRs held for 0.20 (#33, #34, #36). The core's and TerrascopeBrCore's main now have the API (Terrascope#73, TerrascopeBrCore#17).
 
 ## 0.19.7
 
