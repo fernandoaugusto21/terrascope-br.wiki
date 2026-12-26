@@ -10,6 +10,7 @@ Install the newest build with Scoop:
 
 | Version | Date (UTC) | Release |
 |---|---|---|
+| [0.19.7](#0197) | 2026-12-26 14:07 | [windows-465ee43-br3214a7a-cff04aa9-rde9d5a6](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-br3214a7a-cff04aa9-rde9d5a6) |
 | [0.19.6](#0196) | 2026-12-24 20:10 | [windows-465ee43-brb901136-c8bf318b-ra02f3f3](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-brb901136-c8bf318b-ra02f3f3) |
 | [0.19.5](#0195) | 2026-12-24 19:26 | [windows-1983e8d-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-1983e8d-brb901136-c8b03afb-r34f91bf) |
 | [0.19.4](#0194) | 2026-12-24 18:23 | [windows-33ca089-brb901136-c8b03afb-r34f91bf](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-33ca089-brb901136-c8b03afb-r34f91bf) |
@@ -40,6 +41,25 @@ Install the newest build with Scoop:
 | [0.4](#04) | 2026-11-22 18:14 | [windows-179e900-br3804d9c](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br3804d9c) |
 | [0.3](#03) | 2026-11-22 18:06 | [windows-179e900-br930998f](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-179e900-br930998f) |
 | [0.2](#02) | 2026-11-22 05:53 | [windows-cbe6c83-brf27ef28](https://github.com/fernandoaugusto21/terrascope-br/releases/tag/windows-cbe6c83-brf27ef28) |
+
+## 0.19.7
+
+2026-12-26 14:07 UTC · Tests: remove the session's temporary folder on exit · [release](https://github.com/fernandoaugusto21/TerrascopeBr/releases/tag/windows-465ee43-br3214a7a-cff04aa9-rde9d5a6)
+
+#### TerrascopeBrCore (shared layers)
+
+- **Tests: remove the session's temporary folder on exit** ([#14](https://github.com/fernandoaugusto21/TerrascopeBrCore/pull/14))
+  `tests/conftest.py` made a new folder under `%TEMP%` (`terrascope-br-tests-*`) for every pytest session, to hold `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`, and never removed it. One session leaves one folder; mutation testing runs one session per mutant, so a day of it left thousands behind and filled the system disk.
+
+#### TerrascopeBr (plugin)
+
+- **Tests: remove the session's temporary folder on exit** ([#53](https://github.com/fernandoaugusto21/TerrascopeBr/pull/53))
+  `tests/conftest.py` made a new folder under `%TEMP%` (`terrascope-br-tests-*`) for every pytest session, to hold `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`, and never removed it. One session leaves one folder; mutation testing runs one session per mutant, so a day of it left thousands behind and filled the system disk.
+
+#### TerrascopeRmsp (Greater São Paulo)
+
+- **Tests: remove the session's temporary folder on exit** ([#35](https://github.com/fernandoaugusto21/TerrascopeRmsp/pull/35))
+  `tests/conftest.py` made a new folder under `%TEMP%` (`terrascope-rmsp-tests-*`) for every pytest session, to hold `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`, and never removed it. One session leaves one folder; mutation testing runs one session per mutant, so a day of it left thousands behind and filled the system disk.
 
 ## 0.19.6
 
